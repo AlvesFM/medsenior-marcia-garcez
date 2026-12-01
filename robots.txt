@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medsenior-marcia-garcez.vercel.app/sitemap.xml

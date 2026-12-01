@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://medsenior-marcia-garcez.vercel.app/</loc>
+    <image:image><image:loc>https://medsenior-marcia-garcez.vercel.app/assets/og-imagem.jpg</image:loc></image:image>
+    <image:image><image:loc>https://medsenior-marcia-garcez.vercel.app/assets/hero-casal-idosos.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://medsenior-marcia-garcez.vercel.app/privacidade.html</loc>
+  </url>
+</urlset>
