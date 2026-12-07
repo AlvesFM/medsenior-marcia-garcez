@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Planos MedSênior | Márcia Garcez</title>
-<meta name="description" content="Planos MedSênior com Márcia Garcez: Enfermaria, Apartamento, MedSênior Black e MedSênior Infinite. Planos para quem tem 44 anos ou mais. Solicite sua cotação.">
+<title>Planos de Saúde MedSênior para 44+ | Márcia Garcez, Corretora Autorizada</title>
+<meta name="description" content="Plano de saúde MedSênior para quem tem 44 anos ou mais, sem coparticipação. Compare Enfermaria, Apartamento, Black e Infinite e peça sua cotação com a corretora autorizada Márcia Garcez.">
 <!-- Pré-visualização ao compartilhar o link (WhatsApp, Instagram, Facebook) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -23,6 +23,63 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icone-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="canonical" href="https://medsenior-marcia-garcez.vercel.app/">
+<!-- Perguntas frequentes para o Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quem pode contratar a MedSênior?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A MedSênior é um plano de saúde voltado exclusivamente para pessoas com 44 anos ou mais. As regras para incluir dependentes são explicadas na cotação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os planos têm coparticipação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Os planos MedSênior são sem coparticipação: você não paga valor extra a cada consulta ou exame."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre Enfermaria, Apartamento, Black e Infinite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Enfermaria tem ampla cobertura ambulatorial e hospitalar, com preço acessível. O Apartamento oferece acomodação exclusiva em apartamento durante as internações. O Black é a linha de alta qualidade em cuidados de saúde, e o Infinite é o plano mais exclusivo e completo da MedSênior, com seguro viagem com cobertura nacional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funcionam as carências?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A MedSênior faz um estudo de redução de carência para cada contratação. Os prazos que valem para o seu caso são explicados no atendimento, antes de você decidir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é CPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CPT é a Cobertura Parcial Temporária, uma regra da ANS para doenças ou lesões preexistentes informadas na declaração de saúde. Durante um período, alguns procedimentos ligados a essas condições ficam com cobertura limitada. A Márcia explica como isso se aplica ao seu caso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Em quais cidades a MedSênior atende?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A MedSênior tem unidades próprias no Distrito Federal, Espírito Santo, Minas Gerais, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Sul e São Paulo. Os planos Enfermaria e Apartamento atendem as cidades de cada região, e o Black e o Infinite têm abrangência nesses oito estados. A Márcia confirma a disponibilidade para a sua cidade."
+      }
+    }
+  ]
+}
+</script>
 <!-- Dados para o Google: nome, logo e imagem do site -->
 <script type="application/ld+json">
 {
@@ -41,14 +98,17 @@
       "logo": "https://medsenior-marcia-garcez.vercel.app/assets/icone-512.png",
       "image": "https://medsenior-marcia-garcez.vercel.app/assets/og-imagem.jpg",
       "telephone": "+55 61 98627-2441",
+      "founder": { "@type": "Person", "name": "Márcia Garcez de Castro" },
       "sameAs": ["https://www.instagram.com/marciagarcezsaude/"]
     }
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap">
+<!-- Fontes hospedadas no próprio site (mais rápido e sem enviar dados do visitante ao Google) -->
+<link rel="preload" href="assets/fontes/manrope-latin-66cfc0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/dm-serif-display-latin-8c7199.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fontes.css">
+<link rel="preload" href="assets/hero-casal-idosos.jpg" as="image" fetchpriority="high">
 <style>
 /* Identidade: cores oficiais da logo MedSênior (verde #006633 e verde-lima #80A517),
    com branco, verdes claros e neutros quentes. Nenhum azul.
@@ -985,7 +1045,7 @@ section[id] { scroll-margin-top: calc(var(--cabecalho) + 12px); }
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atendimento personalizado</li>
           </ul>
           <div class="consultora">
-            <img src="assets/marcia-garcez-retrato.jpg" alt="" width="640" height="640" loading="lazy">
+            <img src="assets/marcia-garcez-retrato.jpg" alt="Márcia Garcez, consultora MedSênior" width="640" height="640" loading="lazy">
             <div><strong>Márcia Garcez</strong><span>Sua consultora MedSênior</span></div>
           </div>
         </div>
@@ -1029,7 +1089,7 @@ section[id] { scroll-margin-top: calc(var(--cabecalho) + 12px); }
           </div>
           <p class="form__falha" id="form-falha" role="alert" hidden></p>
           <button class="btn btn--primario" type="submit" id="form-enviar">Calcular agora <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></button>
-          <p class="form__nota" id="form-nota"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><span>Seus dados são usados apenas para o contato sobre a cotação.</span></p>
+          <p class="form__nota" id="form-nota"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><span>Seus dados são usados apenas para o contato sobre a cotação. <a href="privacidade.html">Política de Privacidade</a></span></p>
         </form>
 
         <div class="obrigado" id="cadastro-obrigado" role="status" tabindex="-1" hidden>
